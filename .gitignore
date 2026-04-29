@@ -1,0 +1,32 @@
+# Compiled Java files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+dist/
+bin/
+out/
+
+# Java applet cache
+.appletviewer/
+
+# OS specific files
+.DS_Store
+*.tmp
+
+# Local configuration
+local.properties
