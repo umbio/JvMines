@@ -1,10 +1,10 @@
 # Contributing to JVMines
 
-Thank you for your interest in contributing to JVMines! This project is maintained as a personal archive and historical preservation of Java applet development from the late 1990s.
+Thank you for your interest in contributing to JVMines! This project is maintained as a historical archive and preservation of Java applet development from the late 1990s.
 
 ## About This Project
 
-JVMines is a nostalgic recreation of the Minesweeper game in Java, originally developed in 1997. The project is maintained locally and not published online.
+JVMines is a nostalgic recreation of the Minesweeper game in Java, originally developed in 1997. The project is published on GitHub for archival, educational, and community preservation purposes. **All code remains in its original 1997 form** — contributions should respect this historical nature.
 
 ## How to Contribute
 
@@ -63,7 +63,7 @@ appletviewer java.html
 
 ## Questions or Suggestions?
 
-Feel free to document your ideas and improvements. This is a learning and preservation project, so all contributions that enhance or clarify the codebase are valued.
+Feel free to document your ideas and improvements. This is a learning and preservation project focused on maintaining a working snapshot of 1990s Java applet development. All contributions that enhance documentation, fix critical issues, or add clarity are valued.
 
 ## Acknowledgments
 

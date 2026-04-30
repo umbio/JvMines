@@ -1,6 +1,14 @@
 # JVMines
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![Java Version](https://img.shields.io/badge/Java-1.1%2B-orange.svg)
+![Status](https://img.shields.io/badge/Status-Historical%20Archive-blue.svg)
+
 A Java implementation of the classic Minesweeper game, originally developed as a Java applet in 1997.
+
+## ⚠️ Historical Archive Notice
+
+This is a **preserved historical artifact** from 1997 containing original Java applet source code. It is maintained as a retro computing archive for educational and nostalgic purposes. Java applets are no longer supported in modern browsers, and this code reflects Java language conventions and practices from that era.
 
 ## Overview
 
