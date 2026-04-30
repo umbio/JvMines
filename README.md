@@ -37,7 +37,7 @@ JVMines is a nostalgic recreation of the Microsoft Minesweeper game concept, imp
 - **Type**: Java Applet
 - **Target**: Java 1.1+ compatible browsers
 - **Created**: April 1997
-- **Original Author**: Umberto Marzo
+- **Original Author**: umbio
 
 ## How to Compile
 
@@ -73,7 +73,7 @@ A button component with image support for custom visual representation.
 
 ## Original Source Information
 
-Written by Umberto Marzo in Messina, Italy (1997)
+Written by umbio in Messina, Italy (1997)
 
 The original concept is based on Microsoft's Minesweeper game.
 

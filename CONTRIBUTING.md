@@ -68,7 +68,7 @@ Feel free to document your ideas and improvements. This is a learning and preser
 ## Acknowledgments
 
 - Original concept: Microsoft Minesweeper
-- Original implementation: Umberto Marzo (1997)
+- Original implementation: umbio (1997)
 - Contributors: [Add your name here when contributing]
 
 Thank you for helping preserve this piece of Java history!

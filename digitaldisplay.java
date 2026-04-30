@@ -8,10 +8,9 @@
    methods:    void SetValue(String      value to display)
 
    written by:
-     Umberto Marzo  
+     umbio  
      Messina (Italy)
-     umarzo@eniware.it
-     www.geocities.com/SiliconValley/Pines/4619
+     
 
      "Thanks to Kazuma's kzmClock applet"
 */

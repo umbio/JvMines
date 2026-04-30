@@ -2,11 +2,9 @@
    JVMines v2.0 apr '97
    
    This is the final realese version. 
-   written by Umberto Marzo 
+   written by umbio 
    Messina(Italy)
-   umarzo@eniware.it
-   http://www.geocities.com/SiliconValley/Pines/4619/
-   http://www.eniware.it/iwp/
+   
  
    The original concept of the game is copyrighted by Microsoft Corp.
 */ 
